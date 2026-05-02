@@ -1,0 +1,25 @@
+# Seguridad y Secretos
+.env
+*.pem
+*.key
+
+# Python / Backend
+__pycache__/
+.venv/
+.env/
+*.pyc
+
+# Supabase y Docker
+supabase/.temp/
+.supabase/
+docker/volumes/
+
+# Archivos de Datos (Cargas de Excel)
+*.xlsx
+*.csv
+*.xls
+
+# Temporales de Neovim y Sistema
+*.swp
+*.swo
+.DS_Store
