@@ -11,4 +11,4 @@ Sistema Distribuido para la gestión de inventario de **Krellboynes Manga**.
 * `supabase/`: Migraciones y configuración de la BD.
 * `src/`: Código fuente de la aplicación.
 
-# logro de esta semana guardas datos de un diccionario poderlas extraer un ecxel desde pyton 
+# logro de esta semana guardar datos de un diccionario poderlas extraer un ecxel desde pyton 
