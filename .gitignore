@@ -5,6 +5,7 @@
 
 # Python / Backend
 __pycache__/
+venv/
 .venv/
 .env/
 *.pyc
